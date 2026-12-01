@@ -1,0 +1,32 @@
+{
+  "app_name": "MehrSazan Iran",
+  "config_version": 1,
+  "currency": "Toman",
+  "free_trial_days": 3,
+  "plans": [
+    {
+      "id": "monthly",
+      "name": "یک ماهه",
+      "price": 200000,
+      "enabled": true
+    },
+    {
+      "id": "quarterly",
+      "name": "سه ماهه",
+      "price": 350000,
+      "enabled": true
+    },
+    {
+      "id": "yearly",
+      "name": "یک ساله",
+      "price": 580000,
+      "enabled": true
+    },
+    {
+      "id": "lifetime",
+      "name": "دائمی",
+      "price": 690000,
+      "enabled": true
+    }
+  ]
+}
